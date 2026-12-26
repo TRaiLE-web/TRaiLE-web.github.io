@@ -1,0 +1,2 @@
+[{"relation":["delegate_permission/common.handle_all_urls"],
+"target":{"namespace":"android_app","package_name":"com.example.sublime","sha256_cert_fingerprints":["6C:67:73:83:E1:66:6D:DA:62:9D:DB:C7:D0:5B:02:A8:7D:B3:3F:42:D2:E5:5B:EB:54:E4:2A:26:96:77:BA:40"]}}]
